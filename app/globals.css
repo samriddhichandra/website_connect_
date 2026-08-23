@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  @apply bg-ink-950 text-ink-100;
+}
+
+/* Shared surface tokens make every existing page theme-aware. */
+html.dark .bg-white { @apply !bg-ink-900; }
+html.dark .bg-ink-50 { @apply !bg-ink-800; }
+html.dark .border-ink-100,
+html.dark .border-ink-200 { @apply !border-ink-800; }
+html.dark .text-ink-900 { @apply !text-ink-50; }
+html.dark .text-ink-800,
+html.dark .text-ink-700,
+html.dark .text-ink-600 { @apply !text-ink-300; }
+html.dark .text-ink-500 { @apply !text-ink-400; }
+html.dark .eyebrow { @apply !border-ink-700 !bg-ink-900 !text-ink-300; }
+html.dark .btn-secondary { @apply !border-ink-700 !bg-ink-900 !text-ink-100 hover:!bg-ink-800; }
+html.dark .btn-ghost { @apply !text-ink-300 hover:!bg-ink-800 hover:!text-white; }
+
+.theme-toggle {
+  @apply relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-ink-200 bg-white text-ink-700 transition-colors hover:bg-ink-50 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-200 dark:hover:bg-ink-800;
+}
+
+::selection {
+  @apply bg-brand-500/20 text-brand-900;
+}
+
+.container-px {
+  @apply px-6 sm:px-8 lg:px-10;
+}
+
+.section-y {
+  @apply py-20 sm:py-28;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-600 via-brand-500 to-accent-500;
+}
+
+.card-surface {
+  @apply bg-white border border-ink-100 rounded-2xl shadow-soft;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-brand-600 hover:shadow-glow active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-200 bg-white px-6 py-3 text-sm font-semibold text-ink-900 transition-all hover:border-ink-300 hover:bg-ink-50 active:scale-[0.98];
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-ink-600 transition-colors hover:text-ink-900 hover:bg-ink-50;
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-ink-600;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
