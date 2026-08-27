@@ -14,7 +14,7 @@ export default function Industries() {
             Purpose-built for how your industry sells
           </h2>
           <p className="mt-4 text-lg text-ink-600">
-            From e-commerce to healthcare, GrowthConnect adapts to the
+            From e-commerce to healthcare, Message Tweeet Solutions adapts to the
             channels and compliance needs your industry demands.
           </p>
         </div>

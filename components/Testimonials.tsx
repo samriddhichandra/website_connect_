@@ -11,7 +11,7 @@ export default function Testimonials() {
         <div className="mx-auto max-w-2xl text-center">
           <span className="eyebrow mx-auto">Loved by growth teams</span>
           <h2 className="mt-5 font-display text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">
-            Don't just take our word for it
+            Don&apos;t just take our word for it
           </h2>
         </div>
 

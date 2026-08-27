@@ -8,7 +8,7 @@ import { siteConfig, faqs } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with the GrowthConnect team to book a demo, ask a question, or talk about your growth marketing goals.",
+    "Get in touch with the Message Tweeet Solutions team to ask a question or talk about your growth marketing goals.",
 };
 
 const contactMethods = [
@@ -33,7 +33,7 @@ const contactMethods = [
   {
     icon: MessageCircle,
     label: "Live chat",
-    value: "Available weekdays, 9am–6pm PT",
+    value: "Available weekdays, 9am–6pm IST",
     href: "#",
   },
 ];
@@ -44,7 +44,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact us"
         title="Let's talk about your growth goals"
-        subtitle="Book a personalized demo or send us a message — our team typically responds within one business day."
+        subtitle="Send us a message — our team typically responds within one business day."
       />
 
       <section className="section-y pt-0">
@@ -84,17 +84,17 @@ export default function ContactPage() {
 
               <div className="rounded-2xl border border-ink-100 bg-gradient-to-br from-ink-950 to-brand-950 p-6 text-white">
                 <p className="font-display text-base font-bold">
-                  Prefer a live walkthrough?
+                  Need help getting started?
                 </p>
                 <p className="mt-2 text-sm text-ink-300">
-                  Book a 30-minute demo with our team and see GrowthConnect
-                  configured for your use case.
+                  Tell us about your goals and our team will help you find the
+                  right solution for your use case.
                 </p>
                 <a
-                  href="mailto:hello@growthconnect.io?subject=Demo%20request"
+                  href="mailto:hello@messagetweet.com?subject=General%20inquiry"
                   className="mt-5 inline-flex items-center justify-center rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink-900 transition-colors hover:bg-brand-50"
                 >
-                  Book a demo
+                  Contact us
                 </a>
               </div>
             </div>

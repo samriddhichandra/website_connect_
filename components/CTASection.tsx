@@ -14,9 +14,9 @@ interface CTASectionProps {
 }
 
 export default function CTASection({
-  title = "Ready to grow faster with GrowthConnect?",
+  title = "Ready to grow faster with Message Tweeet Solutions?",
   subtitle = "Join thousands of teams running lead gen, messaging, and SEO from one connected platform.",
-  primaryLabel = "Book a demo",
+  primaryLabel = "Contact us",
   primaryHref = "/contact",
   secondaryLabel = "View pricing",
   secondaryHref = "/pricing",

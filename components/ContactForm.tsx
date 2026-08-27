@@ -163,7 +163,7 @@ export default function ContactForm() {
 
         <div>
           <label htmlFor="interest" className="text-sm font-semibold text-ink-800">
-            I'm interested in
+            I&apos;m interested in
           </label>
           <select
             id="interest"
@@ -232,9 +232,11 @@ export default function ContactForm() {
           )}
         </AnimatePresence>
       </button>
-      <p className="text-center text-xs text-ink-500">
-        By submitting, you agree to our privacy policy. We'll never share
-        your information.
+      <p className="text-center text-xs leading-relaxed text-ink-500">
+        By submitting this form, you agree to our Privacy Policy and consent to
+        receive communications from us via RCS, WhatsApp, and SMS. We respect
+        your privacy and will never share your personal information with third
+        parties.
       </p>
     </form>
   );

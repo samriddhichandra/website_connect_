@@ -22,7 +22,7 @@ export default function DashboardMockup() {
             <span className="h-3 w-3 rounded-full bg-green-400" />
           </div>
           <span className="hidden text-xs font-medium text-ink-400 sm:block">
-            app.growthconnect.io/dashboard
+            app.messagetweet.com/dashboard
           </span>
           <div className="h-6 w-6 rounded-full bg-gradient-to-br from-brand-500 to-accent-500" />
         </div>

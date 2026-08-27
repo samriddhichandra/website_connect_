@@ -15,7 +15,7 @@ export default function ThemeToggle() {
   const toggleTheme = () => {
     const nextTheme = theme === "dark" ? "light" : "dark";
     document.documentElement.classList.toggle("dark", nextTheme === "dark");
-    window.localStorage.setItem("growthconnect-theme", nextTheme);
+    window.localStorage.setItem("messagetweet-theme", nextTheme);
     setTheme(nextTheme);
   };
 

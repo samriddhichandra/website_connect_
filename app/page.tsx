@@ -20,7 +20,7 @@ export default function HomePage() {
       <FAQ
         items={faqs}
         title="Frequently asked questions"
-        subtitle="Everything you need to know about getting started with GrowthConnect."
+        subtitle="Everything you need to know about getting started with Message Tweeet Solutions."
       />
       <CTASection />
     </>

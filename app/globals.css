@@ -26,6 +26,8 @@ html.dark body {
 /* Shared surface tokens make every existing page theme-aware. */
 html.dark .bg-white { @apply !bg-ink-900; }
 html.dark .bg-ink-50 { @apply !bg-ink-800; }
+html.dark .bg-ink-50\/50,
+html.dark .bg-ink-50\/60 { @apply !bg-ink-800; }
 html.dark .border-ink-100,
 html.dark .border-ink-200 { @apply !border-ink-800; }
 html.dark .text-ink-900 { @apply !text-ink-50; }
@@ -33,6 +35,11 @@ html.dark .text-ink-800,
 html.dark .text-ink-700,
 html.dark .text-ink-600 { @apply !text-ink-300; }
 html.dark .text-ink-500 { @apply !text-ink-400; }
+html.dark .text-brand-600,
+html.dark .text-brand-700 { @apply !text-brand-300; }
+html.dark input,
+html.dark textarea,
+html.dark select { @apply !bg-ink-900 !text-ink-100 placeholder:!text-ink-400; }
 html.dark .eyebrow { @apply !border-ink-700 !bg-ink-900 !text-ink-300; }
 html.dark .btn-secondary { @apply !border-ink-700 !bg-ink-900 !text-ink-100 hover:!bg-ink-800; }
 html.dark .btn-ghost { @apply !text-ink-300 hover:!bg-ink-800 hover:!text-white; }

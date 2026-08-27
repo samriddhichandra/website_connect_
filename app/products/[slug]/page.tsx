@@ -76,7 +76,7 @@ export default function ProductPage({ params }: ProductPageProps) {
               </p>
               <div className="mt-9 flex flex-col gap-4 sm:flex-row">
                 <Link href="/contact" className="btn-primary px-7 py-3.5 text-base">
-                  Book a demo
+                  Contact us
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link href="/pricing" className="btn-secondary px-7 py-3.5 text-base">
@@ -255,7 +255,7 @@ export default function ProductPage({ params }: ProductPageProps) {
 
       <CTASection
         title={`Ready to launch ${product.shortName}?`}
-        subtitle="Talk to our team and see how GrowthConnect fits into your existing stack."
+        subtitle="Talk to our team and see how Message Tweeet Solutions fits into your existing stack."
       />
     </>
   );

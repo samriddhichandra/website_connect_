@@ -42,7 +42,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-600"
           >
-            GrowthConnect unifies lead generation, SMS, WhatsApp, RCS, SEO,
+            Message Tweeet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO,
             and social optimization — so your team can run every growth
             channel from a single dashboard instead of five disconnected
             tools.
@@ -55,7 +55,7 @@ export default function Hero() {
             className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row"
           >
             <Link href="/contact" className="btn-primary px-7 py-3.5 text-base">
-              Book a demo
+              Contact us
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link

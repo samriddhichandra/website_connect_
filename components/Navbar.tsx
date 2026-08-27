@@ -56,7 +56,7 @@ export default function Navbar() {
       <nav className="container-px mx-auto flex max-w-7xl items-center justify-between py-4">
         <Link href="/" className="flex items-center gap-2 shrink-0">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-            G
+            M
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-ink-900">
             {siteConfig.name}
@@ -146,7 +146,7 @@ export default function Navbar() {
             Log in
           </Link>
           <Link href="/contact" className="btn-primary">
-            Book a demo
+            Contact us
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -187,7 +187,7 @@ export default function Navbar() {
                   onClick={() => setMobileOpen(false)}
                 >
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-                    G
+                    M
                   </span>
                   <span className="font-display text-lg font-bold text-ink-900">
                     {siteConfig.name}
@@ -275,7 +275,7 @@ export default function Navbar() {
                   className="btn-primary w-full"
                   onClick={() => setMobileOpen(false)}
                 >
-                  Book a demo
+                  Contact us
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

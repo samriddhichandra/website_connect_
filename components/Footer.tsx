@@ -40,7 +40,7 @@ export default function Footer() {
           <div className="col-span-2">
             <Link href="/" className="flex items-center gap-2">
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-                G
+                M
               </span>
               <span className="font-display text-lg font-bold text-white">
                 {siteConfig.name}
@@ -87,7 +87,13 @@ export default function Footer() {
             © {new Date().getFullYear()} {siteConfig.name}, Inc. All rights
             reserved.
           </p>
-          <div className="flex items-center gap-2 text-xs text-ink-500">
+          <div className="flex flex-wrap items-center gap-3 text-xs text-ink-500">
+            <a
+              href={siteConfig.url}
+              className="hover:text-white transition-colors"
+            >
+              messagetweet.com
+            </a>
             <Mail className="h-3.5 w-3.5" />
             <a
               href={`mailto:${siteConfig.email}`}

@@ -7,7 +7,7 @@ import { Heart, Rocket, Users2, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "GrowthConnect's mission is to give every growth team the tools to reach customers on any channel from one connected platform.",
+    "Message Tweeet Solutions' mission is to give every growth team the tools to reach customers on any channel from one connected platform.",
 };
 
 const values = [
@@ -40,9 +40,9 @@ const values = [
 const timeline = [
   {
     year: "2019",
-    title: "GrowthConnect founded",
+    title: "Message Tweeet Solutions founded",
     description:
-      "Started as a simple SMS tool for a handful of e-commerce brands in San Francisco.",
+      "Started as a simple SMS tool for a handful of e-commerce brands in Gurugram.",
   },
   {
     year: "2021",
@@ -79,9 +79,9 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About GrowthConnect"
+        eyebrow="About Message Tweeet Solutions"
         title="We believe growth shouldn't require a dozen disconnected tools"
-        subtitle="GrowthConnect was built by a small team of marketers and engineers tired of stitching together five different platforms just to run a single campaign."
+        subtitle="Message Tweeet Solutions was built by a small team of marketers and engineers tired of stitching together five different platforms just to run a single campaign."
       />
 
       <section className="section-y pt-0">
@@ -93,7 +93,7 @@ export default function AboutPage() {
             <p className="mt-4 text-lg leading-relaxed text-ink-600">
               Give every growth team — no matter their size — the ability to
               find, message, and convert customers on any channel from a
-              single connected platform. We believe great marketing shouldn't
+              single connected platform. We believe great marketing shouldn&apos;t
               require a dozen logins, duplicate contact lists, or disconnected
               reporting.
             </p>
@@ -187,7 +187,7 @@ export default function AboutPage() {
 
       <CTASection
         title="Want to join the team?"
-        subtitle="We're always looking for curious, customer-obsessed people to help shape the future of GrowthConnect."
+        subtitle="We're always looking for curious, customer-obsessed people to help shape the future of Message Tweeet Solutions."
         primaryLabel="View open roles"
         primaryHref="/contact"
         secondaryLabel="Contact us"

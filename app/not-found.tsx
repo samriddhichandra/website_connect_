@@ -9,11 +9,11 @@ export default function NotFound() {
       </span>
       <p className="mt-6 font-display text-6xl font-bold text-ink-900">404</p>
       <h1 className="mt-3 font-display text-2xl font-bold text-ink-900">
-        We couldn't find that page
+        We couldn&apos;t find that page
       </h1>
       <p className="mt-3 max-w-md text-base text-ink-600">
-        The page you're looking for may have been moved or doesn't exist.
-        Let's get you back on track.
+        The page you&apos;re looking for may have been moved or doesn&apos;t exist.
+        Let&apos;s get you back on track.
       </p>
       <Link href="/" className="btn-primary mt-8">
         Back to homepage

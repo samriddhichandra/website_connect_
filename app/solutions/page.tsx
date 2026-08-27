@@ -11,7 +11,7 @@ import { Icon } from "@/components/icon-map";
 export const metadata: Metadata = {
   title: "Solutions",
   description:
-    "See how GrowthConnect solves lead generation, customer engagement, and organic growth for teams of every size.",
+    "See how Message Tweeet Solutions solves lead generation, customer engagement, and organic growth for teams of every size.",
 };
 
 const solutions = [
@@ -41,7 +41,7 @@ export default function SolutionsPage() {
       <PageHero
         eyebrow="Solutions"
         title="Solve the whole funnel, not just one channel"
-        subtitle="GrowthConnect groups its products into solutions that solve real growth problems — from filling your pipeline to scaling organic reach."
+        subtitle="Message Tweeet Solutions groups its products into solutions that solve real growth problems — from filling your pipeline to scaling organic reach."
       />
 
       <section className="section-y pt-0">

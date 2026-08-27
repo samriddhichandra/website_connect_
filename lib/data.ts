@@ -9,13 +9,14 @@ import {
 } from "./types";
 
 export const siteConfig = {
-  name: "GrowthConnect",
+  name: "Message Tweeet Solutions",
+  url: "https://messagetweet.com",
   tagline: "The growth marketing platform for ambitious teams",
   description:
-    "GrowthConnect unifies lead generation, SMS, WhatsApp, RCS, SEO, and social optimization into one connected platform — so your team can find, message, and convert customers without switching tools.",
-  email: "hello@growthconnect.io",
-  phone: "+1 (555) 018-2044",
-  address: "148 Market Street, Suite 900, San Francisco, CA 94103",
+    "Message Tweeet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO, and social optimization into one connected platform — so your team can find, message, and convert customers without switching tools.",
+  email: "hello@messagetweet.com",
+  phone: "+91 124 456 7890",
+  address: "Sector 44, Gurugram, Haryana 122003, India",
 };
 
 export const products: Product[] = [
@@ -27,7 +28,7 @@ export const products: Product[] = [
     description:
       "Capture, score, and route high-intent leads from every channel into one unified pipeline.",
     longDescription:
-      "GrowthConnect Lead Generation combines intelligent forms, on-site intent tracking, and enrichment to turn anonymous visitors into sales-ready leads. Automatically score and route every lead to the right rep the moment they show buying intent, so your team spends time closing instead of searching.",
+      "Message Tweeet Solutions Lead Generation combines intelligent forms, on-site intent tracking, and enrichment to turn anonymous visitors into sales-ready leads. Automatically score and route every lead to the right rep the moment they show buying intent, so your team spends time closing instead of searching.",
     icon: "Target",
     gradient: "from-brand-500 to-accent-500",
     accentColor: "brand",
@@ -78,9 +79,9 @@ export const products: Product[] = [
     ],
     useCases: [
       {
-        title: "B2B demo requests",
+        title: "B2B sales inquiries",
         description:
-          "Qualify and route demo requests to the right AE instantly based on company size and territory.",
+          "Qualify and route sales inquiries to the right AE instantly based on company size and territory.",
       },
       {
         title: "E-commerce waitlists",
@@ -112,7 +113,7 @@ export const products: Product[] = [
       {
         question: "Which CRMs are supported?",
         answer:
-          "GrowthConnect natively syncs with all major CRMs and offers an open API and webhooks for anything custom.",
+          "Message Tweeet Solutions natively syncs with all major CRMs and offers an open API and webhooks for anything custom.",
       },
     ],
   },
@@ -124,7 +125,7 @@ export const products: Product[] = [
     description:
       "Send personalized, compliant SMS campaigns and automations with open rates that email can't touch.",
     longDescription:
-      "Reach customers where they already are. GrowthConnect SMS Marketing gives you drag-and-drop campaign building, two-way conversations, and lifecycle automations — all with built-in compliance for TCPA, GDPR, and carrier requirements so you can scale without risk.",
+      "Reach customers where they already are. Message Tweeet Solutions SMS Marketing gives you drag-and-drop campaign building, two-way conversations, and lifecycle automations — all with built-in compliance for TCPA, GDPR, and carrier requirements so you can scale without risk.",
     icon: "MessageSquare",
     gradient: "from-accent-500 to-brand-600",
     accentColor: "accent",
@@ -209,7 +210,7 @@ export const products: Product[] = [
       {
         question: "Can I run SMS and WhatsApp from the same list?",
         answer:
-          "Yes — contacts and segments are shared across every GrowthConnect channel, including WhatsApp and RCS.",
+          "Yes — contacts and segments are shared across every Message Tweeet Solutions channel, including WhatsApp and RCS.",
       },
     ],
   },
@@ -221,7 +222,7 @@ export const products: Product[] = [
     description:
       "Send rich media campaigns and automate support over the world's most-used messaging app.",
     longDescription:
-      "GrowthConnect's official WhatsApp Business API integration lets you send interactive catalogs, rich media, and automated flows to customers worldwide — combining the reach of the world's largest messaging platform with enterprise-grade automation and analytics.",
+      "Message Tweeet Solutions' official WhatsApp Business API integration lets you send interactive catalogs, rich media, and automated flows to customers worldwide — combining the reach of the world's largest messaging platform with enterprise-grade automation and analytics.",
     icon: "MessageCircle",
     gradient: "from-accent-400 to-accent-700",
     accentColor: "accent",
@@ -296,7 +297,7 @@ export const products: Product[] = [
       {
         question: "Is this the official WhatsApp Business API?",
         answer:
-          "Yes, GrowthConnect is an official WhatsApp Business Solution Provider, giving you verified access at scale.",
+          "Yes, Message Tweeet Solutions is an official WhatsApp Business Solution Provider, giving you verified access at scale.",
       },
       {
         question: "Do message templates need approval?",
@@ -415,7 +416,7 @@ export const products: Product[] = [
     description:
       "Technical audits, keyword strategy, and content optimization that compound your organic traffic.",
     longDescription:
-      "GrowthConnect SEO combines automated technical audits, competitive keyword research, and content optimization guidance into one workflow — so your team can prioritize the fixes and content that actually move rankings, backed by clear before/after reporting.",
+      "Message Tweeet Solutions SEO combines automated technical audits, competitive keyword research, and content optimization guidance into one workflow — so your team can prioritize the fixes and content that actually move rankings, backed by clear before/after reporting.",
     icon: "Search",
     gradient: "from-brand-600 to-brand-400",
     accentColor: "brand",
@@ -495,7 +496,7 @@ export const products: Product[] = [
       {
         question: "Do you write content for us?",
         answer:
-          "GrowthConnect provides optimization guidance and briefs; you can use your own writers or our partner network.",
+          "Message Tweeet Solutions provides optimization guidance and briefs; you can use your own writers or our partner network.",
       },
       {
         question: "Can it handle multi-location or international sites?",
@@ -512,7 +513,7 @@ export const products: Product[] = [
     description:
       "Plan, publish, and optimize social content across every platform with performance insights built in.",
     longDescription:
-      "Social Media Optimization in GrowthConnect brings scheduling, content optimization, and cross-platform analytics together so your team can plan a month of content in an afternoon and know exactly what's working — without hopping between five different apps.",
+      "Social Media Optimization in Message Tweeet Solutions brings scheduling, content optimization, and cross-platform analytics together so your team can plan a month of content in an afternoon and know exactly what's working — without hopping between five different apps.",
     icon: "Share2",
     gradient: "from-accent-500 to-accent-300",
     accentColor: "accent",
@@ -624,7 +625,7 @@ export const trustLogos: string[] = [
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "GrowthConnect replaced four separate tools for us. Our SMS and WhatsApp campaigns alone now drive nearly a third of our monthly revenue.",
+      "Message Tweeet Solutions replaced four separate tools for us. Our SMS and WhatsApp campaigns alone now drive nearly a third of our monthly revenue.",
     name: "Priya Nandakumar",
     role: "VP of Growth",
     company: "Northwind Retail",
@@ -730,29 +731,29 @@ export const pricingPlans: PricingPlan[] = [
 
 export const faqs: FAQItem[] = [
   {
-    question: "What is GrowthConnect?",
+    question: "What is Message Tweeet Solutions?",
     answer:
-      "GrowthConnect is an all-in-one growth marketing platform that unifies lead generation, SMS, WhatsApp, RCS messaging, SEO, and social media optimization so your team can run every channel from a single dashboard.",
+      "Message Tweeet Solutions is an all-in-one growth marketing platform that unifies lead generation, SMS, WhatsApp, RCS messaging, SEO, and social media optimization so your team can run every channel from a single dashboard.",
   },
   {
     question: "Do I need to be technical to use it?",
     answer:
-      "Not at all. GrowthConnect is built for marketing teams with no-code builders for forms, campaigns, and automations. Our onboarding team helps you get set up in your first week.",
+      "Not at all. Message Tweeet Solutions is built for marketing teams with no-code builders for forms, campaigns, and automations. Our onboarding team helps you get set up in your first week.",
   },
   {
-    question: "Can I try GrowthConnect before committing?",
+    question: "Can I try Message Tweeet Solutions before committing?",
     answer:
       "Yes — every plan starts with a 14-day free trial, no credit card required, so you can test real campaigns before you buy.",
   },
   {
-    question: "Does GrowthConnect integrate with my existing tools?",
+    question: "Does Message Tweeet Solutions integrate with my existing tools?",
     answer:
-      "GrowthConnect natively integrates with major CRMs, e-commerce platforms, ad networks, and analytics tools, plus an open API and webhooks for anything custom.",
+      "Message Tweeet Solutions natively integrates with major CRMs, e-commerce platforms, ad networks, and analytics tools, plus an open API and webhooks for anything custom.",
   },
   {
     question: "Is my customer data secure?",
     answer:
-      "Yes. GrowthConnect is SOC 2 Type II compliant with enterprise-grade encryption in transit and at rest, and supports SSO and granular permissions on higher-tier plans.",
+      "Yes. Message Tweeet Solutions is SOC 2 Type II compliant with enterprise-grade encryption in transit and at rest, and supports SSO and granular permissions on higher-tier plans.",
   },
   {
     question: "Can I switch plans or cancel anytime?",
