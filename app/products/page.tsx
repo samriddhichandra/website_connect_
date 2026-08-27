@@ -9,7 +9,7 @@ import { Icon } from "@/components/icon-map";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Explore Message Tweeet Solutions' full suite: Lead Generation, SMS, WhatsApp, RCS Messaging, SEO, and Social Media Optimization.",
+    "Explore Message Tweet Solutions' full suite: Lead Generation, SMS, WhatsApp, RCS Messaging, SEO, and Social Media Optimization.",
 };
 
 export default function ProductsPage() {

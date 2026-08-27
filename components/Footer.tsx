@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Twitter, Linkedin, Instagram, Youtube, Mail } from "lucide-react";
 import { products, siteConfig } from "@/lib/data";
+import BrandLogo from "@/components/BrandLogo";
 
 const footerNav = {
   Products: products.map((p) => ({ label: p.name, href: `/products/${p.slug}` })),
@@ -39,9 +40,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-10 md:grid-cols-6">
           <div className="col-span-2">
             <Link href="/" className="flex items-center gap-2">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-                M
-              </span>
+              <BrandLogo className="h-9 w-9" />
               <span className="font-display text-lg font-bold text-white">
                 {siteConfig.name}
               </span>

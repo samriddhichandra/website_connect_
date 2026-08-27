@@ -8,7 +8,7 @@ import { siteConfig, faqs } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with the Message Tweeet Solutions team to ask a question or talk about your growth marketing goals.",
+    "Get in touch with the Message Tweet Solutions team to ask a question or talk about your growth marketing goals.",
 };
 
 const contactMethods = [

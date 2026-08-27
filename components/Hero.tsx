@@ -30,9 +30,9 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mt-6 font-display text-4xl font-bold leading-[1.1] tracking-tight text-ink-900 sm:text-5xl lg:text-6xl"
           >
-            Find, message, and convert
-            <br className="hidden sm:block" />
+            Find, message, and convert{" "}
             customers with{" "}
+            <br className="hidden sm:block" />
             <span className="gradient-text">one connected platform</span>
           </motion.h1>
 
@@ -42,7 +42,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-600"
           >
-            Message Tweeet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO,
+            Message Tweet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO,
             and social optimization — so your team can run every growth
             channel from a single dashboard instead of five disconnected
             tools.

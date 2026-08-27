@@ -7,7 +7,7 @@ import { Heart, Rocket, Users2, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Message Tweeet Solutions' mission is to give every growth team the tools to reach customers on any channel from one connected platform.",
+    "Message Tweet Solutions' mission is to give every growth team the tools to reach customers on any channel from one connected platform.",
 };
 
 const values = [
@@ -40,7 +40,7 @@ const values = [
 const timeline = [
   {
     year: "2019",
-    title: "Message Tweeet Solutions founded",
+    title: "Message Tweet Solutions founded",
     description:
       "Started as a simple SMS tool for a handful of e-commerce brands in Gurugram.",
   },
@@ -79,9 +79,9 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Message Tweeet Solutions"
+        eyebrow="About Message Tweet Solutions"
         title="We believe growth shouldn't require a dozen disconnected tools"
-        subtitle="Message Tweeet Solutions was built by a small team of marketers and engineers tired of stitching together five different platforms just to run a single campaign."
+        subtitle="Message Tweet Solutions was built by a small team of marketers and engineers tired of stitching together five different platforms just to run a single campaign."
       />
 
       <section className="section-y pt-0">
@@ -187,7 +187,7 @@ export default function AboutPage() {
 
       <CTASection
         title="Want to join the team?"
-        subtitle="We're always looking for curious, customer-obsessed people to help shape the future of Message Tweeet Solutions."
+        subtitle="We're always looking for curious, customer-obsessed people to help shape the future of Message Tweet Solutions."
         primaryLabel="View open roles"
         primaryHref="/contact"
         secondaryLabel="Contact us"

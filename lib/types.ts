@@ -62,14 +62,6 @@ export interface Product {
   faqs: { question: string; answer: string }[];
 }
 
-export interface Testimonial {
-  quote: string;
-  name: string;
-  role: string;
-  company: string;
-  initials: string;
-}
-
 export interface PricingPlan {
   name: string;
   description: string;

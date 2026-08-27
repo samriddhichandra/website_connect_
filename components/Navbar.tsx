@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
 import { products, siteConfig } from "@/lib/data";
 import { Icon } from "@/components/icon-map";
+import BrandLogo from "@/components/BrandLogo";
 import ThemeToggle from "@/components/ThemeToggle";
 
 const navLinks = [
@@ -54,10 +55,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-px mx-auto flex max-w-7xl items-center justify-between py-4">
-        <Link href="/" className="flex items-center gap-2 shrink-0">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-            M
-          </span>
+        <Link href="/" className="flex shrink-0 items-center gap-2">
+          <BrandLogo className="h-9 w-9" />
           <span className="font-display text-lg font-bold tracking-tight text-ink-900">
             {siteConfig.name}
           </span>
@@ -186,9 +185,7 @@ export default function Navbar() {
                   className="flex items-center gap-2"
                   onClick={() => setMobileOpen(false)}
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 text-white font-display font-bold text-lg">
-                    M
-                  </span>
+                  <BrandLogo className="h-9 w-9" />
                   <span className="font-display text-lg font-bold text-ink-900">
                     {siteConfig.name}
                   </span>

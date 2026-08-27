@@ -13,7 +13,7 @@ export default function HowItWorks() {
             Up and running in days, not months
           </h2>
           <p className="mt-4 text-lg text-ink-600">
-            Message Tweeet Solutions is built to get your team live fast — no lengthy
+            Message Tweet Solutions is built to get your team live fast — no lengthy
             implementation cycles required.
           </p>
         </div>

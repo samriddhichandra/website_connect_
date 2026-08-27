@@ -8,7 +8,7 @@ import { faqs } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Simple, transparent pricing for Message Tweeet Solutions. Start free, scale as you grow — no long-term contracts required.",
+    "Simple, transparent pricing for Message Tweet Solutions. Start free, scale as you grow — no long-term contracts required.",
 };
 
 const pricingFaqs = faqs.slice(0, 4);

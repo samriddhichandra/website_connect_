@@ -1,91 +1,74 @@
-# GrowthConnect
+# Message Tweet Solutions
 
-GrowthConnect is a responsive marketing website for a digital-marketing platform. It presents a connected product suite for capturing demand, engaging customers, and improving organic visibility.
+Message Tweet Solutions is a polished marketing website for a multi-channel growth platform. It presents the product, pricing, industry use cases, customer stories, articles, and contact flow in one responsive Next.js experience.
 
-The site is built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and Lucide icons.
+The interface is designed to feel clear and practical: light and dark themes, restrained motion, readable content, and a consistent brand mark across the navigation and footer.
 
-## Product suite
+## What is included
 
-- **Lead Generation**: capture, qualify, score, and route inbound demand.
-- **SMS Marketing**: send compliant campaigns, automations, and two-way messages.
-- **WhatsApp Marketing**: create rich, conversational customer journeys.
-- **RCS Messaging**: deliver branded, interactive mobile experiences.
-- **SEO**: plan, optimize, and measure organic growth.
-- **Social Media Optimization**: organize content and strengthen social reach.
+- Product pages for lead generation, SMS, WhatsApp, RCS, SEO, and social-media optimisation.
+- Solutions, pricing, about, blog, contact, and custom 404 pages.
+- Responsive desktop and mobile navigation, including an accessible menu and theme switcher.
+- Reusable sections for calls to action, FAQs, product cards, and dashboards.
+- Centralised site copy and data so common updates do not require hunting through page components.
 
-## Features
+## Built with
 
-- Responsive pages for products, solutions, pricing, company information, resources, and contact.
-- Dynamic product and blog routes.
-- Light and dark themes with a saved visitor preference.
-- Motion-driven interface details with accessible navigation and mobile menu.
-- Reusable components and centralized, editable site content.
-
-## Tech stack
-
-- [Next.js 14](https://nextjs.org/) with the App Router
+- [Next.js 14](https://nextjs.org/) and the App Router
 - React 18 and TypeScript
 - Tailwind CSS
 - Framer Motion
-- Lucide React icons
+- Lucide React
 
-## Getting started
+## Run locally
 
-### Prerequisites
-
-- Node.js 18.17 or later
-- npm 9 or later
-
-### Install and run
+You need Node.js 18.17+ and npm 9+.
 
 ```bash
 npm install
 npm run dev
 ```
 
-On Windows systems where PowerShell blocks the `npm` script shim, use:
+Then visit [http://localhost:3000](http://localhost:3000).
+
+If PowerShell blocks the npm script shim on Windows, run the `.cmd` form instead:
 
 ```powershell
 npm.cmd install
 npm.cmd run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+## Commands
 
-## Available commands
-
-| Command | Description |
+| Command | Purpose |
 | --- | --- |
-| `npm run dev` | Starts the local development server. |
-| `npm run build` | Creates an optimized production build. |
-| `npm run start` | Runs the production build locally. |
-| `npm run lint` | Runs the configured lint checks. |
+| `npm run dev` | Starts the development server. |
+| `npm run build` | Creates a production build and checks the application. |
+| `npm run start` | Serves the production build. |
+| `npm run lint` | Runs the project lint rules. |
 
-## Project structure
+## Where to make changes
 
 ```text
 app/                    Routes, layouts, and global styles
   products/[slug]/       Product detail pages
-  blog/[slug]/           Blog article pages
-components/             Reusable sections and interface components
-lib/                    Types and site/product content
-public/                 Static files
+  blog/[slug]/           Individual blog articles
+components/             Shared UI and site sections
+  BrandLogo.tsx          Reusable brand logo
+lib/data.ts              Site copy, products, plans, FAQs, and articles
+lib/types.ts             Shared content types
+public/                 Static assets
 ```
 
-## Content and theming
+For most copy changes, start with [lib/data.ts](./lib/data.ts). Shared visual tokens and dark-mode rules live in [app/globals.css](./app/globals.css), while [tailwind.config.ts](./tailwind.config.ts) contains the design-system configuration.
 
-- Edit [lib/data.ts](./lib/data.ts) to update product copy, pricing, FAQs, testimonials, and blog content.
-- Update brand colours and design tokens in [tailwind.config.ts](./tailwind.config.ts).
-- Global styling and dark-mode surface rules live in [app/globals.css](./app/globals.css).
-- The theme toggle is in [components/ThemeToggle.tsx](./components/ThemeToggle.tsx).
+## Before deployment
 
-## Deployment
-
-Create a production build before deploying:
+Run a production check before publishing:
 
 ```bash
+npm run lint
 npm run build
-npm run start
 ```
 
-The project can be deployed to any hosting provider that supports Next.js, including Vercel.
+The project can be deployed to any host that supports Next.js, including Vercel.

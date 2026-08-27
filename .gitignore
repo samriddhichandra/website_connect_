@@ -17,6 +17,10 @@ coverage/
 .env
 .env.*
 !.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # Logs
 *.log
@@ -36,6 +40,12 @@ pnpm-debug.log*
 .idea/
 *.swp
 *.swo
+.eslintcache
+
+# Local package-manager files
+.npm/
+.yarn/
+.pnp.cjs
 
 # Operating-system files
 .DS_Store

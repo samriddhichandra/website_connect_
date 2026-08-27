@@ -255,7 +255,7 @@ export default function ProductPage({ params }: ProductPageProps) {
 
       <CTASection
         title={`Ready to launch ${product.shortName}?`}
-        subtitle="Talk to our team and see how Message Tweeet Solutions fits into your existing stack."
+        subtitle="Talk to our team and see how Message Tweet Solutions fits into your existing stack."
       />
     </>
   );

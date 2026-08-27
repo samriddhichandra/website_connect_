@@ -1,6 +1,5 @@
 import {
   Product,
-  Testimonial,
   PricingPlan,
   FAQItem,
   Industry,
@@ -9,11 +8,11 @@ import {
 } from "./types";
 
 export const siteConfig = {
-  name: "Message Tweeet Solutions",
+  name: "Message Tweet Solutions",
   url: "https://messagetweet.com",
   tagline: "The growth marketing platform for ambitious teams",
   description:
-    "Message Tweeet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO, and social optimization into one connected platform — so your team can find, message, and convert customers without switching tools.",
+    "Message Tweet Solutions unifies lead generation, SMS, WhatsApp, RCS, SEO, and social optimization into one connected platform — so your team can find, message, and convert customers without switching tools.",
   email: "hello@messagetweet.com",
   phone: "+91 124 456 7890",
   address: "Sector 44, Gurugram, Haryana 122003, India",
@@ -28,7 +27,7 @@ export const products: Product[] = [
     description:
       "Capture, score, and route high-intent leads from every channel into one unified pipeline.",
     longDescription:
-      "Message Tweeet Solutions Lead Generation combines intelligent forms, on-site intent tracking, and enrichment to turn anonymous visitors into sales-ready leads. Automatically score and route every lead to the right rep the moment they show buying intent, so your team spends time closing instead of searching.",
+      "Message Tweet Solutions Lead Generation combines intelligent forms, on-site intent tracking, and enrichment to turn anonymous visitors into sales-ready leads. Automatically score and route every lead to the right rep the moment they show buying intent, so your team spends time closing instead of searching.",
     icon: "Target",
     gradient: "from-brand-500 to-accent-500",
     accentColor: "brand",
@@ -113,7 +112,7 @@ export const products: Product[] = [
       {
         question: "Which CRMs are supported?",
         answer:
-          "Message Tweeet Solutions natively syncs with all major CRMs and offers an open API and webhooks for anything custom.",
+          "Message Tweet Solutions natively syncs with all major CRMs and offers an open API and webhooks for anything custom.",
       },
     ],
   },
@@ -125,7 +124,7 @@ export const products: Product[] = [
     description:
       "Send personalized, compliant SMS campaigns and automations with open rates that email can't touch.",
     longDescription:
-      "Reach customers where they already are. Message Tweeet Solutions SMS Marketing gives you drag-and-drop campaign building, two-way conversations, and lifecycle automations — all with built-in compliance for TCPA, GDPR, and carrier requirements so you can scale without risk.",
+      "Reach customers where they already are. Message Tweet Solutions SMS Marketing gives you drag-and-drop campaign building, two-way conversations, and lifecycle automations — all with built-in compliance for TCPA, GDPR, and carrier requirements so you can scale without risk.",
     icon: "MessageSquare",
     gradient: "from-accent-500 to-brand-600",
     accentColor: "accent",
@@ -210,7 +209,7 @@ export const products: Product[] = [
       {
         question: "Can I run SMS and WhatsApp from the same list?",
         answer:
-          "Yes — contacts and segments are shared across every Message Tweeet Solutions channel, including WhatsApp and RCS.",
+          "Yes — contacts and segments are shared across every Message Tweet Solutions channel, including WhatsApp and RCS.",
       },
     ],
   },
@@ -222,7 +221,7 @@ export const products: Product[] = [
     description:
       "Send rich media campaigns and automate support over the world's most-used messaging app.",
     longDescription:
-      "Message Tweeet Solutions' official WhatsApp Business API integration lets you send interactive catalogs, rich media, and automated flows to customers worldwide — combining the reach of the world's largest messaging platform with enterprise-grade automation and analytics.",
+      "Message Tweet Solutions' official WhatsApp Business API integration lets you send interactive catalogs, rich media, and automated flows to customers worldwide — combining the reach of the world's largest messaging platform with enterprise-grade automation and analytics.",
     icon: "MessageCircle",
     gradient: "from-accent-400 to-accent-700",
     accentColor: "accent",
@@ -297,7 +296,7 @@ export const products: Product[] = [
       {
         question: "Is this the official WhatsApp Business API?",
         answer:
-          "Yes, Message Tweeet Solutions is an official WhatsApp Business Solution Provider, giving you verified access at scale.",
+          "Yes, Message Tweet Solutions is an official WhatsApp Business Solution Provider, giving you verified access at scale.",
       },
       {
         question: "Do message templates need approval?",
@@ -416,7 +415,7 @@ export const products: Product[] = [
     description:
       "Technical audits, keyword strategy, and content optimization that compound your organic traffic.",
     longDescription:
-      "Message Tweeet Solutions SEO combines automated technical audits, competitive keyword research, and content optimization guidance into one workflow — so your team can prioritize the fixes and content that actually move rankings, backed by clear before/after reporting.",
+      "Message Tweet Solutions SEO combines automated technical audits, competitive keyword research, and content optimization guidance into one workflow — so your team can prioritize the fixes and content that actually move rankings, backed by clear before/after reporting.",
     icon: "Search",
     gradient: "from-brand-600 to-brand-400",
     accentColor: "brand",
@@ -496,7 +495,7 @@ export const products: Product[] = [
       {
         question: "Do you write content for us?",
         answer:
-          "Message Tweeet Solutions provides optimization guidance and briefs; you can use your own writers or our partner network.",
+          "Message Tweet Solutions provides optimization guidance and briefs; you can use your own writers or our partner network.",
       },
       {
         question: "Can it handle multi-location or international sites?",
@@ -513,7 +512,7 @@ export const products: Product[] = [
     description:
       "Plan, publish, and optimize social content across every platform with performance insights built in.",
     longDescription:
-      "Social Media Optimization in Message Tweeet Solutions brings scheduling, content optimization, and cross-platform analytics together so your team can plan a month of content in an afternoon and know exactly what's working — without hopping between five different apps.",
+      "Social Media Optimization in Message Tweet Solutions brings scheduling, content optimization, and cross-platform analytics together so your team can plan a month of content in an afternoon and know exactly what's working — without hopping between five different apps.",
     icon: "Share2",
     gradient: "from-accent-500 to-accent-300",
     accentColor: "accent",
@@ -622,57 +621,6 @@ export const trustLogos: string[] = [
   "Meridian Goods",
 ];
 
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "Message Tweeet Solutions replaced four separate tools for us. Our SMS and WhatsApp campaigns alone now drive nearly a third of our monthly revenue.",
-    name: "Priya Nandakumar",
-    role: "VP of Growth",
-    company: "Northwind Retail",
-    initials: "PN",
-  },
-  {
-    quote:
-      "The lead scoring and routing paid for the platform in the first month. Our sales team finally trusts the leads landing in their queue.",
-    name: "Marcus Ellery",
-    role: "Head of Demand Gen",
-    company: "Loomstack",
-    initials: "ME",
-  },
-  {
-    quote:
-      "We rolled out RCS in a week and saw engagement jump almost immediately. The fallback to SMS meant zero risk trying it.",
-    name: "Sofia Marchetti",
-    role: "Director of Marketing",
-    company: "Cascade Travel",
-    initials: "SM",
-  },
-  {
-    quote:
-      "Our organic traffic has nearly tripled since we started using the SEO audits. The prioritization is what makes it actually usable.",
-    name: "David Okonkwo",
-    role: "Content Lead",
-    company: "Faircrest Education",
-    initials: "DO",
-  },
-  {
-    quote:
-      "Having SMS, WhatsApp, and social in one dashboard means our five-person team runs campaigns that used to take fifteen people.",
-    name: "Hana Kobayashi",
-    role: "Marketing Manager",
-    company: "Meridian Goods",
-    initials: "HK",
-  },
-  {
-    quote:
-      "Support is genuinely fast and the platform ships new features constantly. It feels like it's built by people who use it themselves.",
-    name: "Liam Fitzgerald",
-    role: "Growth Lead",
-    company: "Solace Financial",
-    initials: "LF",
-  },
-];
-
 export const pricingPlans: PricingPlan[] = [
   {
     name: "Starter",
@@ -731,29 +679,29 @@ export const pricingPlans: PricingPlan[] = [
 
 export const faqs: FAQItem[] = [
   {
-    question: "What is Message Tweeet Solutions?",
+    question: "What is Message Tweet Solutions?",
     answer:
-      "Message Tweeet Solutions is an all-in-one growth marketing platform that unifies lead generation, SMS, WhatsApp, RCS messaging, SEO, and social media optimization so your team can run every channel from a single dashboard.",
+      "Message Tweet Solutions is an all-in-one growth marketing platform that unifies lead generation, SMS, WhatsApp, RCS messaging, SEO, and social media optimization so your team can run every channel from a single dashboard.",
   },
   {
     question: "Do I need to be technical to use it?",
     answer:
-      "Not at all. Message Tweeet Solutions is built for marketing teams with no-code builders for forms, campaigns, and automations. Our onboarding team helps you get set up in your first week.",
+      "Not at all. Message Tweet Solutions is built for marketing teams with no-code builders for forms, campaigns, and automations. Our onboarding team helps you get set up in your first week.",
   },
   {
-    question: "Can I try Message Tweeet Solutions before committing?",
+    question: "Can I try Message Tweet Solutions before committing?",
     answer:
       "Yes — every plan starts with a 14-day free trial, no credit card required, so you can test real campaigns before you buy.",
   },
   {
-    question: "Does Message Tweeet Solutions integrate with my existing tools?",
+    question: "Does Message Tweet Solutions integrate with my existing tools?",
     answer:
-      "Message Tweeet Solutions natively integrates with major CRMs, e-commerce platforms, ad networks, and analytics tools, plus an open API and webhooks for anything custom.",
+      "Message Tweet Solutions natively integrates with major CRMs, e-commerce platforms, ad networks, and analytics tools, plus an open API and webhooks for anything custom.",
   },
   {
     question: "Is my customer data secure?",
     answer:
-      "Yes. Message Tweeet Solutions is SOC 2 Type II compliant with enterprise-grade encryption in transit and at rest, and supports SSO and granular permissions on higher-tier plans.",
+      "Yes. Message Tweet Solutions is SOC 2 Type II compliant with enterprise-grade encryption in transit and at rest, and supports SSO and granular permissions on higher-tier plans.",
   },
   {
     question: "Can I switch plans or cancel anytime?",
